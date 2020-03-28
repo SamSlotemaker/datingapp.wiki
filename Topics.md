@@ -9,3 +9,4 @@ https://www.youtube.com/watch?v=Rz886HkV1j4&list=PLRqwX-V7Uu6YxDKpFzf_2D84p0cyk4
 4. Use mongoose to object model your database (max)
 
 5. Implement user authentication with passport.js (sjoerd)
+https://glitch.com/~passport-js
