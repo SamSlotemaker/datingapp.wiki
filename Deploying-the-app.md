@@ -34,6 +34,13 @@ heroku login
 ``
 
 Waarna je een toets dient in te drukken en in de browser kunt inloggen. 
+Om een applicatie te lanceren naar Heroku, heb je een app nodig in hun systeem. dit kun je toen met de command 
+
+``
+heroku create
+``
+
+of je kunt dit online doen op de heroku website. Ik heb er voor gekozen om dit online te doen, omdat ik de eerste keer graag visueel mijn opties wilde zien en iets duidelijker inzicht had in wat ik aan het doen was.
 
 Wanneer de repository al een git repository inzit en je hiernaartoe genavigeerd bent, set je een nieuwe remote van heroku waar je jouw repository naar kunt pushen. Dit doe je met:
 
@@ -41,11 +48,13 @@ Wanneer de repository al een git repository inzit en je hiernaartoe genavigeerd 
 heroku git:remote -a <appNaam> 
 ``
 
-Hierna deploy je de applicatie op eenzelfde manier als je dit naar git zou doen, door je bestanden te committen naar deze de heroru remote.
+Hierna deploy je de applicatie op eenzelfde manier als je dit naar git zou doen, door je bestanden te committen en deze te pushen naar de Heroku remote.
  
 ``
-git heroku remote master
+git heroku push master
 ``
+
+https://www.geeksforgeeks.org/deploying-node-applications/
 
 ## Problemen
 Dit ging bij mij niet zonder problemen. 
