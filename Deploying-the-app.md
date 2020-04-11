@@ -95,7 +95,7 @@ const port = process.env.PORT || 3000;
 Wat aangeeft dat er eerst gezocht wordt naar een port variabele in de .env, en wanneer deze niet gevonden wordt, de port toch op 3000 gezet wordt. 
 https://stackoverflow.com/questions/28706180/setting-the-port-for-node-js-server-on-heroku
 
-### changes pushen naar Heroku
+### Changes pushen naar Heroku
 Na het aanpassen van mijn server bestand, moest ik deze opnieuw pushen naar Heroku. Ik kreeg echter dat deze branch al up te date was met wat ik wilde pushen, wat uiteraard niet het geval was. 
 
 Dit kwam blijkbaar, omdat mijn master branch gepusht werd, terwijl ik eigenlijk de development branch wilde pushen, omdat dit in ons geval de branch is die wij willen testen.
