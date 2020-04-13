@@ -42,3 +42,9 @@ Om data op te slaan moet je een nieuwe variabel maken en die opslaan.
 `const userDocument = new userModel({ firstName: 'Max', lastName: 'Wieringa' });`
 
 `userDocument.save();`
+
+## Bronnen
+
+Mongoose documentation. (2018, 17 januari). Geraadpleegd op 13 april 2020, van [https://mongoosejs.com](https://mongoosejs.com)
+
+Munro, J. (2017, 9 oktober). An Introduction to Mongoose for MongoDB and Node.js. Geraadpleegd op 13 april 2020, van [https://code.tutsplus.com/articles/an-introduction-to-mongoose-for-mongodb-and-nodejs--cms-29527](https://code.tutsplus.com/articles/an-introduction-to-mongoose-for-mongodb-and-nodejs--cms-29527)
