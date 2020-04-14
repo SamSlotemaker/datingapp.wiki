@@ -39,3 +39,15 @@ Een EditorConfig file maakt gebruik van key value pairs die van elkaar worden ge
 ![Key value pairs EditorConfig](https://user-images.githubusercontent.com/51541543/79235106-794e5a80-7e6b-11ea-9bb9-6618fce1293b.png)
 
 Pair keys zijn hoofdletter gevoelig en moeten kleine letters zijn. Het maximale aantal karakters voor een key pair is 50 karakters en het maximale aantal karakters voor een value pair is 255 karakters. 
+
+## Bronnen:
+
+EditorConfig Team. (z.d.). EditorConfig. Geraadpleegd op 14 april 2020, van [https://editorconfig.org](https://editorconfig.org)
+
+editorconfig. (2018, 15 februari). Editorconfig/editorconfig-core-js. Geraadpleegd op 14 april 2020, van [https://github.com/editorconfig/editorconfig-core-js#readme](https://github.com/editorconfig/editorconfig-core-js#readme)
+
+EditorConfig Team. (z.d.-b). EditorConfig Specification — EditorConfig Specification documentation. Geraadpleegd op 14 april 2020, van [https://editorconfig-specification.readthedocs.io/en/latest/](https://editorconfig-specification.readthedocs.io/en/latest/)
+
+Wildcards. (z.d.). Geraadpleegd op 14 april 2020, van [https://tldp.org/LDP/GNU-Linux-Tools-Summary/html/x11655.htm](https://tldp.org/LDP/GNU-Linux-Tools-Summary/html/x11655.htm)
+
+LINFO. (2006, 17 juli). How to use wildcards, by The Linux Information Project (LINFO). Geraadpleegd op 14 april 2020, van [http://www.linfo.org/wildcard.html](http://www.linfo.org/wildcard.html)
