@@ -8,4 +8,5 @@ MD5 hashing heeft altijd een 128bit code uit als output genereren. Ook mogen twe
 
 
 bronnen: 
+https://www.byte.nl/kennisbank/onderhoud/gegevens-beveiligen-met-encryptie-en-hashing
 https://auth0.com/blog/adding-salt-to-hashing-a-better-way-to-store-passwords/
