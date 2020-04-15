@@ -105,3 +105,5 @@ Express routing. Express documentatie, geraadpleegd op 14 april, van https://exp
 & https://expressjs.com/en/4x/api.html#router
 
 Lets build that app. How to Refactor Code into Multiple Files with Router. (2018), geraadpleegd op 14 april van https://www.youtube.com/watch?v=TQU6BWtc3yc&t=56s
+
+Door: Sam
