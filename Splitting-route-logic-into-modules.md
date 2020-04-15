@@ -44,3 +44,5 @@ en deze kun je dan als callback gebruiken op je routes.
 ``
 app.get("/add", userForm)
 ``
+
+https://expressjs.com/en/guide/routing.html
